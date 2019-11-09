@@ -12,9 +12,9 @@
 <h3>Javascript</h3>
 <p>Where can i learn</p>
 <ul>
-    <li><a href="https://developer.mozilla.org/ko/docs/Learn/JavaScript/First_steps/What_is_JavaScript">What is Javascript</a></li>
+    <li><a href="https://developer.mozilla.org/ko/docs/Learn/JavaScript/First_steps/What_is_JavaScript">Mozilla.org</a></li>
 </ul>
 <p>What i learned</p>
 <ul>
-    <li>...</li>
+    <li>What is Javascript</li>
 </ul>
