@@ -3,7 +3,7 @@
 <h3>HTML/CSS</h3>
 <p>Where can i learn</p>
 <ul>
-    <li><a href="https://ko.khanacademy.org">Kahn Academy</a></li>
+    <li><a href="https://ko.khanacademy.org">Khan Academy</a></li>
 </ul>
 <p>What i learned</p>
 <ul>
