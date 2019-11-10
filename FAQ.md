@@ -1,0 +1,2 @@
+### Single quote vs. Double quote
+- https://stackoverflow.com/questions/242813/when-to-use-double-or-single-quotes-in-javascript
