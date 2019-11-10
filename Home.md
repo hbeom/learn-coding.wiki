@@ -18,3 +18,8 @@
 <ul>
     <li>What is Javascript</li>
 </ul>
+<h3>Python</h3>
+<h4>Flask</h4>
+<ul>
+    <li><a href="https://www.fun-coding.org/flask_basic-1.html">Start Python and Flask</a></li>
+</ul>
