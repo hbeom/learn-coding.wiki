@@ -4,6 +4,7 @@
 <p>Where can i learn</p>
 <ul>
     <li><a href="https://ko.khanacademy.org">Khan Academy</a></li>
+    <li><a href="http://www.csszengarden.com/">CSS Zengarden</a></li>
 </ul>
 <p>What i learned</p>
 <ul>
