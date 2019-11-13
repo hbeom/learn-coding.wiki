@@ -13,7 +13,9 @@
 <h3>Javascript</h3>
 <p>Where can i learn</p>
 <ul>
-    <li><a href="https://developer.mozilla.org/ko/docs/Learn/JavaScript/First_steps/What_is_JavaScript">Mozilla.org</a></li>
+    <li><a href="https://developer.mozilla.org/ko/docs/Learn/JavaScript/First_steps
+/What_is_JavaScript">Mozilla.org</a></li>
+    <li><a href="https://developer.mozilla.org/ko/docs/Learn/JavaScript">https://developer.mozilla.org/ko/docs/Learn/JavaScript</a></li>
 </ul>
 <p>What i learned</p>
 <ul>
